@@ -34,7 +34,7 @@ th{background:var(--card)}
 
 <div class="logo">Spray Up<span>.</span></div>
 <h1>Política de Privacidade</h1>
-<p class="upd">Última atualização: 7 de dezembro de 2026</p>
+<p class="upd">Última atualização: 8 de dezembro de 2026</p>
 
 <p>Esta política explica quais dados o aplicativo <b>Spray Up - Calculadora Automotiva</b> ("Spray Up", "app") usa, para que usa e quais são os seus direitos. Ao usar o app, você concorda com o que está descrito aqui. Tratamos os dados de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 
@@ -50,7 +50,9 @@ th{background:var(--card)}
 
 <p><b>b) Dados de uso e desempenho.</b> Usamos o Google Analytics e o Cloudflare Web Analytics para entender como o app é usado (por exemplo, telas visitadas) e se ele está funcionando bem. Para isso, o app cria um identificador aleatório que fica salvo no seu aparelho. Esse identificador não contém seu nome nem seu e-mail.</p>
 
-<p><b>c) Dados que você preenche no app.</b> Favoritos, histórico de cálculos, Vistorias de Entrada, Ordens de Serviço, fotos, assinaturas e dados de clientes digitados por você nesses documentos. Esses dados ficam <b>somente no seu aparelho</b> e não são enviados aos nossos servidores.</p>
+<p><b>c) Consultas ao servidor.</b> Para calcular a mistura e pesquisar cores, o app envia ao nosso servidor (Cloudflare Workers) os dados da consulta, como marca, produto, quantidade e cor pesquisada. Para evitar abusos, o servidor usa o seu endereço IP por até 1 minuto, apenas na memória, para limitar o número de consultas. Esse IP não é gravado.</p>
+
+<p><b>d) Dados que você preenche no app.</b> Favoritos, histórico de cálculos, Vistorias de Entrada, Ordens de Serviço, fotos, assinaturas e dados de clientes digitados por você nesses documentos. Esses dados ficam <b>somente no seu aparelho</b> e não são enviados aos nossos servidores.</p>
 
 <h2>2. Onde os dados ficam</h2>
 <table>
@@ -59,6 +61,7 @@ th{background:var(--card)}
   <tr><td>Foto de perfil</td><td>Apenas no seu aparelho</td></tr>
   <tr><td>Favoritos, histórico, vistorias, OS, fotos e assinaturas</td><td>Apenas no seu aparelho</td></tr>
   <tr><td>Dados de uso (identificador aleatório e telas visitadas)</td><td>Google Analytics e Cloudflare</td></tr>
+  <tr><td>Consultas de cálculo e de cores</td><td>Servidor do app (Cloudflare Workers), sem gravação</td></tr>
 </table>
 <p>Como os dados locais ficam no aparelho, se você limpar os dados do app ou do navegador, ou trocar de celular, eles podem ser perdidos. Os servidores do Google e da Cloudflare podem estar localizados fora do Brasil.</p>
 
